@@ -1,0 +1,14 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >
+<suite name = "TestSuite" parallel="classes" thread-count="2">
+    <test name = "RegressionTests">
+        <groups>
+            <run>
+                <include name="smoke"/>
+            </run>
+        </groups>
+        <classes>
+            <class name = "scenarios.FrameworkBuildTest"/>
+            <class name = "scenarios.MockAPITest" />
+        </classes>
+    </test>
+</suite>

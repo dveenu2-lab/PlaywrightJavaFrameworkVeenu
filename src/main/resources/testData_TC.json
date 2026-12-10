@@ -1,0 +1,10 @@
+[
+  {
+    "email": "abc@x.com",
+    "password": "test12"
+  },
+  {
+    "email": "def@x.com",
+    "password": "new"
+}
+]
