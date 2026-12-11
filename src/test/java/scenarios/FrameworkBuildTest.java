@@ -23,11 +23,11 @@ public class FrameworkBuildTest extends BaseTest{
                 "Chennai",
                 "100.00",
                 "2026-12-27T19:35",
-                "50");
+                "500");
         eventPage.navigateToEventPage();
-        page.waitForLoadState(LoadState.NETWORKIDLE);
+//        page.waitForLoadState(LoadState.NETWORKIDLE);
         Locator targetcardBefore = eventPage.findTargetCard(title);
-        int beforeBooking = eventPage.getSeatcount(title);
+        int beforeBooking = eventPage.getSeatcount(targetcardBefore);
         eventPage.navigateToBooking(targetcardBefore);
         BookingPage bookingPage = new BookingPage(page);
         int numberofTickets = 5;
@@ -37,7 +37,8 @@ public class FrameworkBuildTest extends BaseTest{
         eventPage.navigateToEventPage();
         page.waitForTimeout(10000);
         page.waitForLoadState(LoadState.NETWORKIDLE);
-        int afterBooking =  eventPage.getSeatcount(title);
+        Locator targetcardAfter = eventPage.findTargetCard(title);
+        int afterBooking =  eventPage.getSeatcount(targetcardAfter);
         Assert.assertEquals(afterBooking , (beforeBooking-(numberofTickets+1)));
     }
 }

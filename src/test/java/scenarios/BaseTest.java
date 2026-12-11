@@ -29,8 +29,8 @@ public class BaseTest {
        else if ("safari".equals(browserName)){
            browser = playwright.webkit().launch();
        }else{
-//           browser =  playwright.chromium().launch(new BrowserType.LaunchOptions().setHeadless(false));
-           browser =  playwright.chromium().launch();
+           browser =  playwright.chromium().launch(new BrowserType.LaunchOptions().setHeadless(false));
+//           browser =  playwright.chromium().launch();
        }
         page = browser.newPage();
 //        page.setDefaultTimeout(8000); //Locators timeout globally changes

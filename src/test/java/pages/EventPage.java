@@ -46,8 +46,8 @@ public class EventPage {
         return targetcard;
     }
 
-    public int getSeatcount(String title){
-        Locator targetcard = findTargetCard(title);
+    public int getSeatcount(Locator targetcard){
+//        Locator targetcard = findTargetCard(title);
         String seatsText = targetcard.getByText("seats").innerText();
         int beforeBooking = Integer.parseInt(seatsText.split(" ")[0]);
         System.out.println("No.of seats before booking: " + beforeBooking);
