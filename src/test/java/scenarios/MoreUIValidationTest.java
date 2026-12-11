@@ -18,7 +18,7 @@ public class MoreUIValidationTest {
     @BeforeMethod
     public void setup(){
         playwright = Playwright.create();
-        browser = playwright.chromium().launch(new BrowserType.LaunchOptions().setHeadless(false));
+        browser = playwright.chromium().launch(new BrowserType.LaunchOptions().setHeadless(true));
 
         //incognito window
         context = browser.newContext();
