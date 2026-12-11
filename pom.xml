@@ -52,16 +52,13 @@
     </dependencies>
     <profiles>
         <profile>
-            <id>smoke</id>
+            <id>Regression</id>
             <build>
                 <plugins>
                     <plugin>
                         <groupId>org.apache.maven.plugins</groupId>
                         <artifactId>maven-surefire-plugin</artifactId>
                         <version>3.6.1</version>
-                        <configuration>
-                            <groups>smoke</groups>
-                        </configuration>
                     </plugin>
                 </plugins>
             </build>
